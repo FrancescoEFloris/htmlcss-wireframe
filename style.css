@@ -1,3 +1,31 @@
+ * {
+     margin: 0; padding: 0; box-sizing: border-box;
+}
 body {
     width: 512px;
+    border: 2px dashed black;
+}
+.mtitle {
+    width: 100%;
+
+    text-align: center;
+}
+.line {
+    width: 100%;
+    height: 4px;
+    background-color: black;
+}
+.stitle {
+    margin: 10px 40px;
+
+
+
+
+    
+    border: 2px solid black;
+    padding: 10px 20px 10px 10px;
+}
+.foot {
+    font-size: 70%;
+    padding: 5px 0 20px 10px;
 }
